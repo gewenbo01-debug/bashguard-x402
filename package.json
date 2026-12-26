@@ -1,0 +1,30 @@
+{
+  "name": "bashguard-x402",
+  "version": "1.0.0",
+  "description": "Deterministic coding-agent Bash & shell command firewall, Base64/IFS de-obfuscator, credential exfiltration detector & Claude Code PreToolUse hook via x402 ($0.002 Base USDC), MCP & zero-network CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "bashguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "bash-firewall",
+    "coding-agent-security",
+    "claude-code-hook",
+    "shell-command-guard",
+    "exfiltration-detection",
+    "pretooluse-hook",
+    "x402",
+    "mcp",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
