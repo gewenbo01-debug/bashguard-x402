@@ -2,6 +2,8 @@
 
 [![Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/bashguard-x402/badge.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/bashguard-x402)
 [![BashGuard Audited](https://bashguard.psyverse.fun/badge.svg?scenario=curl_pipe_sh_exfil)](https://bashguard.psyverse.fun/report?scenario=curl_pipe_sh_exfil)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-bashguard-x402-9cb71814/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-bashguard-x402-9cb71814)
+
 
 Deterministic sub-5ms Bash & shell command firewall, Base64/`$IFS`/quote-split de-obfuscator, `~/.ssh`/`~/.aws`/`.env` exfiltration blocker, and Claude Code `PreToolUse` hook generator — zero external dependencies, pure Node.js >=20.
 
